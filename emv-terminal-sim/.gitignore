@@ -1,0 +1,16 @@
+build/
+.vscode/
+.DS_Store
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+compile_commands.json
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
